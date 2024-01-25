@@ -6,3 +6,4 @@
 **Sensor fusion**
 
 ![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/2851f372-0822-4e3c-8a8d-60dcc70ba167)
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/f9367ccd-bab4-40d6-9569-72969bbb5c9a)
