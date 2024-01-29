@@ -23,6 +23,7 @@
 ![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/cbada559-381a-4ffe-89d7-c104b436dc31)
 ![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/59fa0fa2-a759-4a42-a6fd-88b4559bbb6e)
 ![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/a778abd7-2430-42a8-ad84-39072f5cb670)
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/560b4afc-bbdf-45e3-8caf-b40adcca7078)
 
 
 
