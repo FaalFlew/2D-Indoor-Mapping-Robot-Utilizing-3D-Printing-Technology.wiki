@@ -1,6 +1,10 @@
 ### Keywords
 **Raspberry Pi camera**
 
+**Radar**
+
+**Ultrasonic Sensor**
+
 **Lidar**
 
 **Sensor fusion**
