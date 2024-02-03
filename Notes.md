@@ -9,6 +9,8 @@
 
 **Sensor fusion**
 
+**Stereo camera**
+
 ![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/2851f372-0822-4e3c-8a8d-60dcc70ba167)
 ![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/f9367ccd-bab4-40d6-9569-72969bbb5c9a)
 ![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/25ae9524-7a6a-4dd3-8b46-d9abe96fb3ce)
@@ -29,6 +31,7 @@
 ![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/a778abd7-2430-42a8-ad84-39072f5cb670)
 ![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/560b4afc-bbdf-45e3-8caf-b40adcca7078)
 ![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/f01698d3-9850-48d7-af94-cead098aaf77)
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/eeb5f1d7-425f-40e7-b404-12d8da017883)
 
 
 
