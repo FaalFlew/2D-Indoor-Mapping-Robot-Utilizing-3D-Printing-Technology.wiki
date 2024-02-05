@@ -32,7 +32,6 @@
 6. **As the developer and end-user of the system, I want to design and develop an interactive app for visualizing and exploring the generated maps, so that users can interact with the mapping results effectively.**
    - Design and develop an interactive mapping app.
    - Implement features for users to visualize and explore maps.
-   - Ensure cross-platform compatibility of the mapping app.
 
 7. **As the developer and end-user of the system, I want to integrate individual components of the mapping system into a cohesive system, conduct comprehensive testing, and identify and resolve any integration issues, so that the system functions reliably and effectively.**
    - Integrate components of the mapping system.
