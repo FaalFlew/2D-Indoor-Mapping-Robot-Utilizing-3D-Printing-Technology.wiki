@@ -1,5 +1,7 @@
 # Autonomous Mapping Robot Project User Stories
 
+#### The main focus is on the field of Simultaneous Localization and Mapping (SLAM), which is a fundamental problem in robotics and computer vision where a robot or sensor platform builds a map of an unknown environment while simultaneously tracking its own position within that environment
+
 1. **As the developer and end-user of the system, I want to implement a real-time image capture system using the integrated camera so that the robot can continuously capture high-quality images during exploration.**
    - Develop a real-time image capture system.
    - Implement functionality for consistent capture of high-quality images.
