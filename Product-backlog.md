@@ -40,9 +40,9 @@
    - Create user guides and tutorials.
    - Ensure documentation clarity and accessibility.
 
-9. **As the developer and end-user of the system, I want to deploy the autonomous mapping system for demonstration and evaluation purposes, gather feedback from users and stakeholders, and identify areas for improvement and future enhancements.**
+9. **As the developer and end-user of the system, I want to deploy the autonomous mapping system for demonstration and evaluation purposes, gather feedback from users, and identify areas for improvement and future enhancements.**
    - Deploy the mapping system for demonstration.
-   - Gather feedback from users and stakeholders.
+   - Gather feedback from users.
    - Identify areas for improvement and future enhancements.
 
 10. **As the developer and end-user of the system, I want to identify performance bottlenecks, implement optimizations to improve system speed and efficiency, and continuously monitor and fine-tune system performance based on real-world usage and feedback.**
