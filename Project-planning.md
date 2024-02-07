@@ -9,3 +9,5 @@ In this sprint the main goal was creating the product backlog and setting up the
 The product backlog was completed, and setting up the project was completed. There was some necessary research done and lots of work including book and scientific papers among many other relevant sources for this project, have been discovered. An estimate of a timeline with milestones for the entire project lifespan has been created.
 
 **What could be improved?**
+
+Setting deadlines for each task is appropriate. Improving documentation is also important.
