@@ -7,7 +7,7 @@ sensor,
 IMU sensor,**
 2D Lidar?
 
-## about the hardware pieces
+## about the hardware
 
 ## How they are used
 
