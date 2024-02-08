@@ -3,5 +3,7 @@
 **Raspberry pi, 
 raspberry pi camera, 
 sonar / ultrasonic sensors,
-sensor,**
+sensor,
+IMU sensor,**
 2D Lidar?
+
