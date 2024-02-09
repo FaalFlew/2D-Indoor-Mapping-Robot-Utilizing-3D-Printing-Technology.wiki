@@ -2,7 +2,7 @@
 ## 1 Retrospective (24.Jan - 7.Feb)
 **Sprint goals**
 
-In this sprint the main goal was creating the product backlog and setting up the project. Secondly, doing lots of research in terms of the necessary theory to achieve the desired final product. Thirdly and lastly, creating a timeline with milestones for the entire project lifespan.
+In this sprint the main goal was creating the product backlog and setting up the project. Secondly, doing lots of research in terms of the necessary theory (hardware included) to achieve the desired final product. Thirdly and lastly, creating a timeline with milestones for the entire project lifespan.
 
 **What went well**
 
