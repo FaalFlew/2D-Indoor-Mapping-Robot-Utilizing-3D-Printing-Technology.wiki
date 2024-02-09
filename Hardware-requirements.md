@@ -14,6 +14,7 @@ IMU sensor,**
 
 **Ultrasonic sensor** similar to lidar in the sense it detects the distance of objects by shooting soundwaves which reflect back. Mainly used for close object detection to avoid collision for example in parking. In this project this is particularly useful.
 
+**IMU sensor** This measures if an object is moving/accelerating, rotating... etc. This should be used for localization in SLAM.
 
 ## How they are used
 
