@@ -12,6 +12,8 @@ IMU sensor,**
 
 **Raspberry pi**, a mini computer without mouse and keyboard.
 
+**Raspberry pi camera**, similar to a normal camera, compatible with the raspberry pi.
+
 **Ultrasonic sensor** similar to lidar in the sense it detects the distance of objects by shooting soundwaves which reflect back. Mainly used for close object detection to avoid collision for example in parking. In this project this is particularly useful.
 
 **IMU sensor** This measures if an object is moving/accelerating, rotating... etc. This should be used for localization in SLAM.
