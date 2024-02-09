@@ -4,48 +4,49 @@
 
 ***
 
-1. **As the developer and end-user of the system, I want to implement a real-time image capture system using the integrated camera so that the robot can continuously capture high-quality images during exploration.**
-   - Develop a real-time image capture system.
-   - Implement functionality for consistent capture of high-quality images.
-   - Ensure low latency and minimal delay in image processing.
+1. **As the developer and user, I want to create a system for capturing images in real-time using the robot's camera, so the robot can capture clear images as it moves.**
+   - Develop a system for real-time image capture.
+   - Ensure the system consistently captures clear images.
+   - Minimize delays in processing images.
 
-2. **As the developer and end-user of the system, I want to plan and execute data collection sessions to gather diverse and representative training data for machine learning models, so that the system can effectively recognize and classify objects.**
+2. **As the developer and user, I want to plan and carry out data collection sessions to gather different types of data needed for training the robot to recognize objects, so it can identify objects accurately.**
    - Plan and execute data collection sessions.
-   - Label collected data for object recognition and classification.
-   - Organize and preprocess collected data for efficient training of machine learning models.
+   - Label collected data for object recognition.
+   - Organize and prepare collected data for training.
 
-3. **As the developer and end-user of the system, I want to research and select appropriate machine learning algorithms for object recognition and classification, so that the system can accurately detect and categorize objects in captured images.**
-   - Research and select machine learning algorithms.
+3. **As the developer and user, I want to research and choose machine learning techniques for teaching the robot to recognize and classify objects, so it can identify objects correctly in images.**
+   - Research machine learning techniques.
    - Implement machine learning models for object detection and classification.
-   - Train and optimize machine learning models using collected training data.
+   - Train and refine machine learning models using collected data.
 
-4. **As the developer and end-user of the system, I want to research and select suitable Simultaneous Localization and Mapping (SLAM) techniques for the mapping robot, so that the system can accurately localize within its environment and generate maps in real-time.**
-   - Research and select SLAM techniques.
-   - Develop algorithms for SLAM to localize the robot and generate maps.
-   - Integrate SLAM techniques with the real-time image capture system.
+4. **As the developer and user, I want to explore and select mapping techniques that allow the robot to understand its surroundings and create maps in real-time, so it can navigate effectively.**
+   - Explore mapping techniques.
+   - Develop algorithms for mapping and localization.
+   - Integrate mapping techniques with the real-time image capture system.
 
-5. **As the developer and end-user of the system, I want to integrate the camera into the mini car platform and explore additional sensors for enhancing environmental awareness, so that the mapping system can effectively navigate and map the environment.**
-   - Integrate the camera into the mini car platform.
-   - Explore and select additional sensors for environmental awareness.
-   - Implement sensor integration with the mini car platform.
+5. **As the developer and user, I want to attach the camera to the robot and consider additional sensors to improve its awareness of the environment, so it can navigate and map accurately.**
+   - Integrate the camera with the robot.
+   - Explore additional sensors for environmental awareness.
+   - Integrate additional sensors with the robot.
 
-6. **As the developer and end-user of the system, I want to design and develop an interactive app for visualizing and exploring the generated maps, so that users can interact with the mapping results effectively.**
-   - Design and develop an interactive mapping app.
-   - Implement features for users to visualize and explore maps.
+6. **As the developer and user, I want to design and develop an app that allows users to view and interact with the maps created by the robot, so users can explore the mapped environment.**
+   - Design an interactive mapping app.
+   - Implement features for viewing and interacting with maps.
+   - Ensure the app works on different devices.
 
-7. **As the developer and end-user of the system, I want to integrate individual components of the mapping system into a cohesive system, conduct comprehensive testing, and identify and resolve any integration issues, so that the system functions reliably and effectively.**
+7. **As the developer and user, I want to integrate different components of the mapping system, test the system thoroughly, and fix any issues to ensure it works reliably.**
    - Integrate components of the mapping system.
-   - Conduct comprehensive testing.
+   - Conduct thorough testing.
    - Identify and resolve integration issues.
 
-8. **As the developer and end-user of the system, I want to prepare comprehensive documentation detailing the system architecture, implementation details, and usage instructions, so that users can understand and utilize the autonomous mapping system effectively.**
-   - Prepare comprehensive documentation.
+8. **As the developer and user, I want to create comprehensive documentation explaining how the mapping system works, so users can understand and use it effectively.**
+   - Prepare documentation explaining system architecture and implementation details.
    - Create user guides and tutorials.
-   - Ensure documentation clarity and accessibility.
+   - Ensure documentation is clear and accessible.
 
-9. **As the developer and end-user of the system, I want to deploy the autonomous mapping system for demonstration and evaluation purposes, gather feedback from users, and identify areas for improvement and future enhancements.**
+9. **As the developer and user, I want to deploy the mapping system for demonstration and gather feedback from users to improve it further.**
    - Deploy the mapping system for demonstration.
-   - Gather feedback from users.
-   - Identify areas for improvement and future enhancements.
+   - Collect feedback from users.
+   - Identify areas for improvement.
 
 ***
