@@ -11,3 +11,7 @@ The product backlog was completed, and setting up the project was completed. The
 **What could be improved?**
 
 Setting deadlines for each task is appropriate. Improving documentation is also important.
+
+**Actions for next sprint**
+Set deadlines, improve documentation
+
