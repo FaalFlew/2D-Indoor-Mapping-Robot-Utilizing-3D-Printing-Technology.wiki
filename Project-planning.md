@@ -1,5 +1,5 @@
 # 1 Sprint (24.Jan - 7.Feb)
-![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/973abbad-55f4-483c-a3fd-409d889e2ac4)
+![github com_users_FaalFlew_projects_11_views_1(High res)](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/8e512314-b7bc-4717-ac4f-4c30a9a09a2e)
 ## 1 Retrospective (24.Jan - 7.Feb)
 **Sprint goals**
 
