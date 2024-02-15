@@ -1,6 +1,6 @@
 # Possible hardware requirements
 
-**Raspberry pi, 
+**Raspberry pi 5, 
 raspberry pi camera, 
 sonar / ultrasonic sensors,
 sensor,
