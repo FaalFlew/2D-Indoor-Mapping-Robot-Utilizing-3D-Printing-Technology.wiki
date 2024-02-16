@@ -20,7 +20,9 @@ IMU sensor,**
 
 
 ### In specific, these are the components that will be used:
+
 **The following hardware parts will be used**
+
 Raspberry Pi 5:
 Raspberry Pi 5 - 8 GB
 Micro SD Card:
