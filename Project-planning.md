@@ -17,3 +17,6 @@ Setting deadlines for each task is appropriate. Improving documentation is also 
 
 Set deadlines, improve documentation
 
+# 2 Sprint (7.Feb - 21.Feb)
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/96745127-f16c-442a-90ae-4df2d47510c2)
+## 2 Retrospective (7.Feb - 21.Feb)
