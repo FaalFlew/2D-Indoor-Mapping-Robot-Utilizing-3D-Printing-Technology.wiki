@@ -19,4 +19,7 @@ Set deadlines, improve documentation
 
 # 2 Sprint (7.Feb - 21.Feb)
 ![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/96745127-f16c-442a-90ae-4df2d47510c2)
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/6c0f52b4-db07-44a8-bff2-4db6d22f6fd1)
+[Time Logs Reports 2024-02-21 22_12_34.pdf](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/files/14365746/Time.Logs.Reports.2024-02-21.22_12_34.pdf)
+
 ## 2 Retrospective (7.Feb - 21.Feb)
