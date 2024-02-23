@@ -10,5 +10,5 @@ https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/issues/16#issuecomment
 
 ### **Feb 22 and 23rd**
 With more than expected amount of research and debugging, I have now managed to get started with the PI 5 connected to an SSD. I have also become somewhat comfortable with using the PI 5 over the past 2 days.
-Link to issue with some pictures.
+Link to issue comment with an update and some pictures attached:
 https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/issues/12#issuecomment-1961948617
