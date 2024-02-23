@@ -23,3 +23,18 @@ Set deadlines, improve documentation
 [Time Logs Reports 2024-02-21 22_12_34.pdf](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/files/14365746/Time.Logs.Reports.2024-02-21.22_12_34.pdf)
 
 ## 2 Retrospective (7.Feb - 21.Feb)
+**Sprint goals**
+
+In this sprint the main goal was doing lots of research regarding which hardware components to use for this project. This includes making sure they are all compatible with each other, along with other minute details. The second goal was to set up all the hardware, get it functional and test it.
+
+**What went well**
+
+I did manage to conclude on which parts to use for this project (excluding robot components)
+
+**What did not go well?**
+
+Although I did decide on exactly which hardware parts to use for the project, I underestimated the amount of time this would take; as a result, time did not allow me to set up the components, get them working and perform tests.
+
+**Actions for next sprint**
+
+ Consider breaking down tasks into smaller, more manageable chunks to avoid underestimation of time.
