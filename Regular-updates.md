@@ -7,3 +7,8 @@ In this page, regular progress updates will be made to track the project's statu
 ### **Feb 15 and 16th**
 After extensive research the past two days lots of products have been ordered, closing an essential GitHub issue ( project task) with a large comment containing a list of all the ordered items which should arrive within a couple of days. Link to issue and comment:
 https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/issues/16#issuecomment-1948440112
+
+### **Feb 22 and 23rd**
+With more than expected amount of research and debugging, I have now managed to get started with the PI 5 connected to an SSD. I have also become somewhat comfortable with using the PI 5 over the past 2 days.
+Link to issue with some pictures.
+https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/issues/12#issuecomment-1961948617
