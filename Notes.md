@@ -50,6 +50,7 @@
 **Source:** https://www.youtube.com/watch?v=wwgmgobDqms
 
 ![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/f07f4d36-be18-4598-b4ba-8d3ea3365bf8)
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/a0367344-143d-4093-9826-33f9aafe8b7a)
 
 **Source:** https://www.youtube.com/watch?v=xACy8l3LsXI
 
