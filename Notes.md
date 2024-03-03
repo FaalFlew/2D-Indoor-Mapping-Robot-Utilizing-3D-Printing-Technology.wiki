@@ -45,7 +45,11 @@
 
 **Source**: https://www.youtube.com/watch?v=GbDXsLW7gSQ
 
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/0577595f-ab9f-4694-af0e-8e81cc798bbc)
 
+**Source:** https://www.youtube.com/watch?v=wwgmgobDqms
 
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/f07f4d36-be18-4598-b4ba-8d3ea3365bf8)
 
+**Source:** https://www.youtube.com/watch?v=xACy8l3LsXI
 
