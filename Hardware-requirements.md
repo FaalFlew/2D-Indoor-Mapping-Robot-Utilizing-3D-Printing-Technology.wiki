@@ -61,6 +61,10 @@ Raspberry Pi Camera Kabel - 200mm
 
 Raspberry Pi Display Kabel - 200mm
 
+resistors
+
+Breadboard
+
 ---
 **The following sensors parts will be used**
 
@@ -76,9 +80,14 @@ HC-SR505 PIR bevegelsessensor
 
 TEMT6000 lyssensor
 
-IMU sensor
+Aksellerometersensor - MPU-6050
 
 ----
+**The following actuators will be used**
+
+Servo motor
+
+---
 **The following robot rover will be used**
 
 Motor
