@@ -85,7 +85,7 @@ Aksellerometersensor - MPU-6050
 ----
 **The following actuators will be used**
 
-Servo motor
+Servo motor 180°
 
 ---
 **The following robot rover will be used**
