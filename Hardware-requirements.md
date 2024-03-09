@@ -65,6 +65,8 @@ resistors
 
 Breadboard
 
+Jumper wires
+
 ---
 **The following sensors parts will be used**
 
