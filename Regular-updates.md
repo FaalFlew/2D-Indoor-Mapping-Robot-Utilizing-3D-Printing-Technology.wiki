@@ -15,3 +15,6 @@ https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/issues/12#issuecomment
 
 ### **Feb 29 and March 1**
 Tested some of the sensors, got the camera working. figured resistors are needed for the ultrasonic in order not to damage the pi 5.
+
+### **March 7 and March 8**
+added servo motor, MPU-6050, breadboard and jumper wires to the hardware. I was able to set up YOLOv8 for object detection. Task 2.2 was not complete, I was unable to test the ultrasonic (unexpected issue with delivery of resistors, store encountered stock error).
