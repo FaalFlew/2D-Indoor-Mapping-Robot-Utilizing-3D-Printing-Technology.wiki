@@ -38,3 +38,26 @@ Although I did decide on exactly which hardware parts to use for the project, I 
 **Actions for next sprint**
 
  Consider breaking down tasks into smaller, more manageable chunks to avoid underestimation of time.
+
+# 3 Sprint (21.Feb - 6.March)
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/52df40a6-a8be-42ae-9b54-ab09f9c264dc)
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/34aee9f5-9c0e-4281-a41f-5e68a275fe9d)
+
+[Time Logs Reports 2024-03-10 15_04_50.pdf](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/files/14550687/Time.Logs.Reports.2024-03-10.15_04_50.pdf)
+
+## 3 Retrospective (21.Feb - 6.March)
+**Sprint goals**
+
+The goal was testing and setting up all the project hardware components for appropriate usage with the required python libraries. 
+
+**What went well**
+
+All sensors were set up and tested, excluding the ultrasonic and the MPU 6050.
+
+**What did not go well?**
+
+More errors and debugging than expected with the pi 5 compared to the pi 4.
+
+**Actions for next sprint**
+
+Break down some tasks into sub tasks
