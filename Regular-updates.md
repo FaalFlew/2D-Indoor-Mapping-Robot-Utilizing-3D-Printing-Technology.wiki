@@ -21,3 +21,6 @@ added servo motor, MPU-6050, breadboard and jumper wires to the hardware. I was 
 
 ### **March 14 and March 15**
 Completed some courses and tutorials on the use of 3d printers and fusion 360. The goal is to 3d print a customized robot platform to fit all the sensors required for the project.
+
+### **March 18**
+Researched more of the required hardware for the robot setup. Added DC motors, motor driver (specifics undecided), Wheels (specifics undecided), battery pack, FlySky transmitter and FS-iA10B reciever to the collection of hardware required for the project.
