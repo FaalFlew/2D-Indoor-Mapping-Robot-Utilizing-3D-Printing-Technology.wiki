@@ -18,3 +18,6 @@ Tested some of the sensors, got the camera working. figured resistors are needed
 
 ### **March 7 and March 8**
 added servo motor, MPU-6050, breadboard and jumper wires to the hardware. I was able to set up YOLOv8 for object detection. Task 2.2 was not complete, I was unable to test the ultrasonic (unexpected issue with delivery of resistors, store encountered stock error).
+
+### **March 14 and March 15**
+Completed some courses and tutorials on the use of 3d printers and fusion 360. The goal is to 3d print a customized robot platform to fit all the sensors required for the project.
