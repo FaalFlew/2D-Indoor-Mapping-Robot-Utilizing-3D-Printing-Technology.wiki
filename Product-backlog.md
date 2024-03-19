@@ -35,3 +35,19 @@
    - Create any necessary short user guides or tutorials.
 
 ***
+## Robot related part of the product backlog
+
+10. **As the developer and user, I want to select and procure motors, wheels, batteries and build my own chassis.**
+   - Research available motors suitable for the robot's size, weight, and overall power requirements.
+   - Research enclosures for vital parts such as the motors and batteries. 
+   - Research and select wheels appropriate for the robot's intended environment.
+   - Determine the necessary screws, nuts, bolts, standoffs required to put together the entire chassis including batteries, wheels...etc.
+   - Research how the entire chassis system is set up together. This includes how the wheels are attached to the motor, how the batteries provide power to the motor... etc.
+
+
+11. **As the developer and user, I want to design a custom robot platform that accommodates all necessary sensors and hardware components required for autonomous mapping, ensuring it meets project requirements and fits with the custom designed chassis.**
+   - Design the robot platform in fusion 360, in a way compatible with the desired custom chassis.
+   - 3D print the designed robot platform.
+   - Attach the designed platform to the custom chassis using the necessary screws, nuts, bolts, standoffs required to put together the entire robot.
+
+***
