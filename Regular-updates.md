@@ -25,6 +25,8 @@ Completed some courses and tutorials on the use of 3d printers and fusion 360. T
 ### **March 18 and March 19**
 Recently it has been discovered that finding a robot which is customized specifically and is compatible with this projects requirements, is extremely difficuly and nonoptimal. The focus has shifted since, and one of the main goals as of now is to create my own robot. This required learning fusion 360 and 3d printing, diving deeper into the electronics world and applying vital concepts in electronics, physics and design to make correct purchase decisions with compatible parts, both electronically and physically.
 
+Given the above statement, I added Robot related part of the product backlog in the **product backlog**
+
 Researched more of the required hardware for the robot setup. Added DC motors with encoders, motor driver (specifics undecided), Wheels (specifics undecided), battery pack, screws (nuts and bolts), FlySky transmitter and FS-iA10B reciever to the collection of hardware required for the project.
 
 Old remote controlled cars i own, deconstructed in order to retrieve key practical information as to how I can build my own robot.
