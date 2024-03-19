@@ -30,11 +30,6 @@
    - Design a mapping app.
    - Implement features for viewing and interacting with maps.
 
-7. **As the developer and user, I want to integrate different components of the mapping system, test the system, and fix any issues to ensure it works reliably.**
-   - Integrate components of the mapping system.
-   - Conduct sufficient testing.
-   - Resolve integration issues
-
 8. **As the developer and user, I want to create comprehensive documentation explaining how the mapping system works, so users can understand and use it effectively.**
    - Prepare documentation explaining system architecture and implementation details.
    - Create any necessary short user guides or tutorials.
