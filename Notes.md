@@ -54,3 +54,7 @@
 
 **Source:** https://www.youtube.com/watch?v=xACy8l3LsXI
 
+![what-is-lidar_-3](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/852ec866-7479-4480-80ef-a2b03fa8baa5)
+**Source:** https://mindy-support.com/news-post/computer-vision-vs-lidar-vs-radar-whats-the-difference/
+
+
