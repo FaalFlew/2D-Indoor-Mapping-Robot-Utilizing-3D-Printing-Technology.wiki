@@ -7,8 +7,6 @@
 1. **As the developer and user, I want to create a system for capturing images in real-time using the robot's camera, so the robot can capture clear images as it moves.**
    - Set up the system with the required sensors and get it working.
    - Develop a system for real-time image capture.
-   - Ensure the system consistently captures clear images
-   - Minimize delays in processing images.
 
 2. **As the developer and user, I want access to relevant data, different types of data needed for training the robot to recognize objects, so it can identify objects accurately.**
    - Label data for object recognition
