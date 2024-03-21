@@ -63,3 +63,4 @@
 ![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/a9862fa3-a43c-4e8a-9ea6-40815d1085cd)
 
 **Source:** https://www.youtube.com/watch?v=ygrsIqWOh3Y
+depending on the voltage requirement for the motor, the motor driver needs to be able to handle that voltage, and the batteries need to be able to proivde that voltage to the motor driver.
