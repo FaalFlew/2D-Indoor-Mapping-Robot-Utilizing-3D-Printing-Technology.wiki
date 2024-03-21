@@ -59,7 +59,7 @@
 
 
 ---
-DC Motor
+## DC Motor
 ![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/a9862fa3-a43c-4e8a-9ea6-40815d1085cd)
 
 **Source:** https://www.youtube.com/watch?v=ygrsIqWOh3Y
