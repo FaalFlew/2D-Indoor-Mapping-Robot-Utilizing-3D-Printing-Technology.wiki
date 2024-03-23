@@ -101,12 +101,14 @@ DC Motor (possibly with encoder?)
 chassis
 
 customized platform
+
 ---
 **The following transmitter/receiver will be used**
 
 transmitter: FLYSKY FS-i6X 
+
 receiver:  iA10B
----
+
 
 ## How they are used
 
