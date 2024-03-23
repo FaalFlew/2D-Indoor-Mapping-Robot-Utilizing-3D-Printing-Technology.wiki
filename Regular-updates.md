@@ -30,3 +30,13 @@ Given the above statement, I added Robot related part of the product backlog in 
 Researched more of the required hardware for the robot setup. Added DC motors with encoders, motor driver (specifics undecided), Wheels (specifics undecided), battery pack, screws (nuts and bolts), FlySky transmitter and FS-iA10B reciever to the collection of hardware required for the project.
 
 Deconstructed old remote controlled cars to extract information on how they are built and setup. https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/issues/21#issuecomment-2010440629
+
+### **March 20, March 21 and March 23**
+Tested Two different TOF sensors with Arduino uno, none of which worked. Both gave error in script. Either the relevant Arduino uno pins are failing or the script.
+
+Researched voltage regulators, motors, wheels, soldering kit and solder flux.
+
+Researched the general connections and setup of the robot components.
+
+Further advancements in the learning of fusion 360 for 3d modelling.
+
