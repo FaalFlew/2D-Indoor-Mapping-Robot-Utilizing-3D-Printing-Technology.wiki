@@ -43,6 +43,7 @@
 
 
 11. **As the developer and user, I want to design a custom robot platform that accommodates all necessary sensors and hardware components required for autonomous mapping, ensuring it meets project requirements and fits with the custom designed chassis.**
+   - Research the use of fusion 360 and 3d printers, learn to use them in order to print desired parts for the project
    - Design the robot platform in fusion 360, in a way compatible with the desired custom chassis.
    - 3D print the designed robot platform.
    - Attach the designed platform to the custom chassis using the necessary screws, nuts, bolts, standoffs required to put together the entire robot.
