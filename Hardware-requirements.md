@@ -84,6 +84,10 @@ TEMT6000 lyssensor
 
 Aksellerometersensor - MPU-6050
 
+VL53L0X Time-of-Flight (ToF) 
+
+6-36V 15A High Power DC Motor Driver Board Precise DC Motor Drive Plate Module
+
 ----
 **The following actuators will be used**
 
