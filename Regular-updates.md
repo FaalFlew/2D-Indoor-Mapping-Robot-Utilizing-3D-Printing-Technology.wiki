@@ -31,7 +31,7 @@ Researched more of the required hardware for the robot setup. Added DC motors wi
 
 Deconstructed old remote controlled cars to extract information on how they are built and setup. https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/issues/21#issuecomment-2010440629
 
-### **March 20, March 21 and March 23**
+### **March 20, March 21 and March 22**
 Tested Two different TOF sensors with Arduino uno, none of which worked. Both gave error in script. Either the relevant Arduino uno pins are failing or the script.
 
 Researched voltage regulators, motors, wheels, soldering kit and solder flux.
