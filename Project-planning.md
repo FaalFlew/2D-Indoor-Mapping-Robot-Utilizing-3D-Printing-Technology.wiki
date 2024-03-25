@@ -61,3 +61,30 @@ More errors and debugging than expected with the pi 5 compared to the pi 4.
 **Actions for next sprint**
 
 Break down some tasks into sub tasks
+
+# 4 Sprint (6.March - 20.March)
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/eed3c8de-f0f7-4c42-a7f1-7cfe629e153b)
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/cb105dc5-7f6e-4dd7-a70f-199698d0c1a0)
+
+[Time Logs Reports 2024-03-25 12_19_14.pdf](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/files/14743409/Time.Logs.Reports.2024-03-25.12_19_14.pdf)
+
+## 4 Retrospective (6.March - 20.March)
+**Sprint goals**
+
+The goal was setting up all the sensors on a robot and creating a computer vision object detection and mapping system. However, I was not able to find a pre made robot that fits my project requirements, or is compatible with raspberry pi. So the objective quickly changed to building my own customized robot.
+
+**What went well**
+
+Was able to take a 3d printing course which grants me access to 3d printing room at NTNU. Got started with fusion 360. Learned a lot about how car robots / remote controlled cars are built. Researched the hardware required for building the custom robot car, added many new hardware components to the project.
+
+**What did not go well?**
+
+Found no pre made robot that fits my project requirements.
+
+Tried getting the VL53L0X Time-of-Flight (ToF) sensor working, got lots of errors. Tried the to get the Vl53L5X working as well, found no libraries on Arduino for it, the sensor could potentially be a scam.
+
+
+**Actions for next sprint**
+
+Focus on one or a few (ideally related) tasks during a day, rather than working on many different tasks throughout the day.
+
