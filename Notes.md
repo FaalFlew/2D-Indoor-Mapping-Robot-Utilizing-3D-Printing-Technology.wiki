@@ -57,6 +57,8 @@
 ![what-is-lidar_-3](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/852ec866-7479-4480-80ef-a2b03fa8baa5)
 **Source:** https://mindy-support.com/news-post/computer-vision-vs-lidar-vs-radar-whats-the-difference/
 
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/59063a65-34eb-4145-af42-ae3a55c7bacf)
+**Source:** https://www.youtube.com/watch?v=wVsfCnyt5jA&list=PLgnQpQtFTOGQrZ4O5QzbIHgl3b1JHimN_&index=2
 
 ---
 ## DC Motor
