@@ -60,7 +60,7 @@
 ![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/59063a65-34eb-4145-af42-ae3a55c7bacf)
 **Source:** https://www.youtube.com/watch?v=wVsfCnyt5jA&list=PLgnQpQtFTOGQrZ4O5QzbIHgl3b1JHimN_&index=2
 
-![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/1ddee5a0-7b1d-4e79-bc21-50231462eeaf)
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/35b09599-1925-48be-bae3-6a46f4526fe6)
 
 **Source:** Robot Operating System for Absolute Beginners: Robotics Programming Made Easy - by [Lentin Joseph]
 
