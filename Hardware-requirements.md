@@ -86,6 +86,8 @@ Aksellerometersensor - MPU-6050
 
 VL53L0X Time-of-Flight (ToF) 
 
+RPLIDAR A1 2D 360 degree 12 meters scanning radius
+
 6-36V 15A High Power DC Motor Driver Board Precise DC Motor Drive Plate Module
 
 ----
@@ -96,7 +98,7 @@ VL53L0X Time-of-Flight (ToF)
 (optional) 6-36V 15A High Power DC Motor Driver Board Precise DC Motor Drive Plate Module
 (optional) L298N Driver Board Module DC Stepper Motor Smart Car Robot Breadboard Peltier High Power Dual H-Bridge Controller for Arduino
 (optional) 5A 90W PWM 12V DC Motor Speed Controller Module DC-DC 4.5V-35V Adjustable Speed Regulator Control Governor Switch 24V
-
+(optional) L293D Motor Control
 ----
 
 **The following actuators will be used**
@@ -109,6 +111,10 @@ Servo motor 180°
 (2x) DC Motor: JGB37-520 Hall Encoder Miniature DC Geared Motor 12V 
 (2x) Off Road Buggy Tires Wheel
 (1x) Castor wheel
+(2x) battery holder 18650X4 slot
+(2x) battery holder 18650X3 slot
+(2x) battery holder 18650X2 slot
+(2x) battery holder 18650X1 slot
 
 customized robot platform
 
