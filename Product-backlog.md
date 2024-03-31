@@ -50,7 +50,7 @@ Priority from top to bottom. However, the developer can start with any part of t
    - Test the robot.
 
 ***
-## Website related part of the project
+## Website related part of the product backlog
 20. **As the developer and user, I  build my own website that is able to send commands to the robot and receive information from the robot.**
    - Determine the programming languages and communication protocol to be used to create the website with the desired features. 
    - Implement features that allow the user to move and navigate the robot by clicking / pressing the necessary buttons on website.
