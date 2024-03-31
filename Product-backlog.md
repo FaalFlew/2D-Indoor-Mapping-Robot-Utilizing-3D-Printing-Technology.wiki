@@ -22,9 +22,10 @@ Priority from top to bottom. However, the developer can start with any part of t
    - Develop or integrate algorithms for mapping and localization
    - Integrate mapping techniques with the real-time image capture system.
 
-5. **As the developer and user, I want to attach the camera to the robot and consider additional sensors to improve its awareness of the environment, so it can navigate and map accurately.**
+5. **As the developer and user, I want to attach the camera to the robot and consider additional sensors to improve its awareness of the environment, enabling sensor fusion techniques for accurate navigation and mapping.**
    - Integrate the camera with the robot.
    - Integrate additional sensors with the robot.
+   - Implement and Optimize sensor fusion techniques.
 
 7. **As the developer and user, I want to create comprehensive documentation explaining how the mapping system works, so users can understand and use it effectively.**
    - Prepare documentation explaining system architecture and implementation details.
