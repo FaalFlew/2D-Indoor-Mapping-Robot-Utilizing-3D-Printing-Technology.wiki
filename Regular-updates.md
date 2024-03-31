@@ -40,3 +40,8 @@ Researched the general connections and setup of the robot components.
 
 Further advancements in the learning of fusion 360 for 3d modelling.
 
+### **March 24, March 25**
+Research various steering mechanisms and the different methods / drive systems that can be used to make a robot rotate. Decided to use the differential drive method, and potentially at a later point if im able to, upgrade to servo mechanical steering.
+
+
+
