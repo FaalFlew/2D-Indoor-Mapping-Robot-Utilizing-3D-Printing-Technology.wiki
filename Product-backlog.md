@@ -2,7 +2,7 @@
 
  **The main focus is on the field of Simultaneous Localization and Mapping (SLAM), which is a fundamental problem in robotics and computer vision where a robot or sensor platform builds a map of an unknown environment while simultaneously tracking its own position within that environment**
 
-Priority from top to bottom. However, the development can start with any part of the project as appropriate.
+Priority from top to bottom. However, the developer can start with any part of the project when deemed suitable.
 
 ***
 
