@@ -40,8 +40,24 @@ Researched the general connections and setup of the robot components.
 
 Further advancements in the learning of fusion 360 for 3d modelling.
 
-### **March 24, March 25**
-Research various steering mechanisms and the different methods / drive systems that can be used to make a robot rotate. Decided to use the differential drive method, and potentially at a later point if im able to, upgrade to servo mechanical steering.
+### **March 24 and March 25**
+Research various steering mechanisms and the different methods / drive systems that can be used to make a robot rotate. Decided to use the differential drive method, and potentially at a later point if I'm able to, upgrade to servo mechanical steering.
 
+### **March 27, March 28 and March 29**
+Researched and decided the specifics of the wheels, rims including dimensions and material. Decided to use two 'Off Road Buggy Tires Wheel', and one castor wheel with rubber tire.
 
+Researched motor drivers and speed regulators, added new motor drivers and speed regulators to the project.
 
+Researched battery holders and battery types to be used for the system.
+
+Added a script to control the servo motor from raspberry pi, can potentially respond to signals from transmitter.
+
+Regarding the robotics part of the project, the pace of progress is going as expected. While the mapping part of the project is lagging behind expectations.
+
+### **March 31**
+
+Updated hardware requirements and updated product backlog. Introduced the **Website related part of the product backlog**
+
+With the addition of the robotics and website related tasks in the product backlog, the project plan has been updated and adjusted accordingly.
+
+Most of the research is done, mainly research of the voltage requirements and batteries to use for the entire system is what's left. I expect  most of next month to be used for intensive development and setting up the entire robot system.
