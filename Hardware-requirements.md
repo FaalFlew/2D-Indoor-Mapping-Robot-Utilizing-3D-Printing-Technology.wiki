@@ -118,13 +118,8 @@ Servo motor 180°
 
 (1x) Castor wheel
 
-(2x) battery holder 18650X4 slot
+(2x) battery holder 18650X3 slot (series, for the motors) 
 
-(2x) battery holder 18650X3 slot
-
-(2x) battery holder 18650X2 slot
-
-(2x) battery holder 18650X1 slot
 
 customized robot platform
 
