@@ -89,18 +89,28 @@ VL53L0X Time-of-Flight (ToF)
 6-36V 15A High Power DC Motor Driver Board Precise DC Motor Drive Plate Module
 
 ----
+**The following motor drive systems will be used**
+
+(2x) DC10-60V DC motor speed regulator 12V 24V 36V 48V High power drive module PWM Motor speed controller 20A current regulator
+
+(optional) 6-36V 15A High Power DC Motor Driver Board Precise DC Motor Drive Plate Module
+(optional) L298N Driver Board Module DC Stepper Motor Smart Car Robot Breadboard Peltier High Power Dual H-Bridge Controller for Arduino
+(optional) 5A 90W PWM 12V DC Motor Speed Controller Module DC-DC 4.5V-35V Adjustable Speed Regulator Control Governor Switch 24V
+
+----
+
 **The following actuators will be used**
 
 Servo motor 180°
 
 ---
-**The following robot rover will be used**
+**The following robot parts will be used**
 
-DC Motor (possibly with encoder?)
+(2x) DC Motor: JGB37-520 Hall Encoder Miniature DC Geared Motor 12V 
+(2x) Off Road Buggy Tires Wheel
+(1x) Castor wheel
 
-chassis
-
-customized platform
+customized robot platform
 
 ---
 **The following transmitter/receiver will be used**
