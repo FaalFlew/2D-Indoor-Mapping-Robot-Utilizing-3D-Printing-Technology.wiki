@@ -49,6 +49,11 @@ Priority from top to bottom. However, the developer can start with any part of t
    - Attach the designed platform to the custom chassis using the necessary screws, nuts, bolts, standoffs required to assemble the complete robot.
    - Test the robot.
 
+12. ***As the developer and user, I want to Calculate essential requirements for our robot system's optimal performance, including voltage, current, and battery runtime. Plan battery capacity, charging infrastructure and voltage regulation**
+   - Create a detailed sheet with details regarding the voltage and current requirements for each component and the expected runtime of each component.
+   - Develop a diagram illustrating the connections between relevant system components throughout the entire robot.
+
+
 ***
 ## Website related part of the product backlog
 20. **As the developer and user, I  build my own website that is able to send commands to the robot and receive information from the robot.**
