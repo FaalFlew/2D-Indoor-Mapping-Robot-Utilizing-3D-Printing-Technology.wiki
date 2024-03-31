@@ -58,6 +58,7 @@ Regarding the robotics part of the project, the pace of progress is going as exp
 
 Updated hardware requirements and updated product backlog. Introduced the **Website related part of the product backlog**
 
+Research batteries and battery voltage, current, voltage regulators... etc, required for the different components in the robot system
 With the addition of the robotics and website related tasks in the product backlog, the project plan has been updated and adjusted accordingly.
 
 Most of the research is done, mainly research of the voltage requirements and batteries to use for the entire system is what's left. I expect  most of next month to be used for intensive development and setting up the entire robot system.
