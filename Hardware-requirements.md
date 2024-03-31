@@ -99,6 +99,7 @@ RPLIDAR A1 2D 360 degree 12 meters scanning radius
 (optional) L298N Driver Board Module DC Stepper Motor Smart Car Robot Breadboard Peltier High Power Dual H-Bridge Controller for Arduino
 (optional) 5A 90W PWM 12V DC Motor Speed Controller Module DC-DC 4.5V-35V Adjustable Speed Regulator Control Governor Switch 24V
 (optional) L293D Motor Control
+
 ----
 
 **The following actuators will be used**
