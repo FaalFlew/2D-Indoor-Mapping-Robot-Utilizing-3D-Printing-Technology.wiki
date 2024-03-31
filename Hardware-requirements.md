@@ -118,6 +118,7 @@ customized robot platform
 transmitter: FLYSKY FS-i6X 
 
 receiver:  iA10B
+
 ---
 Voltage regulator
 LM2596 Voltage Regulator 24V 12V 5V 3V
