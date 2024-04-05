@@ -72,11 +72,7 @@ Jumper wires
 
 HC-SR04 ultralyd avstandssensor
 
-GY-BMI160 akselerometer og gyro
-
 APDS-9930 Lys- og nærhetssensor
-
-5-veis navigasjons bryter
 
 HC-SR505 PIR bevegelsessensor
 
