@@ -88,5 +88,29 @@ Tried getting the VL53L0X Time-of-Flight (ToF) sensor working, got lots of error
 
 Focus on one or a few (ideally related) tasks during a day, rather than working on many different tasks throughout the day.
 
-# 5 Sprint (20.March - 6 April)
+# 5 Sprint (20.March - 3 April)
 ![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/be1f87d7-f5ff-4dea-a3f5-991df3140113)
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/ccdf288f-5360-4b4f-8b7a-8e80ded1c257)
+
+[Time Logs Reports 2024-04-06 11_14_23.pdf](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/files/14893338/Time.Logs.Reports.2024-04-06.11_14_23.pdf)
+
+## 5 Retrospective (20.March - 3.April)
+**Sprint goals**
+
+The main goal of this sprint is acquiring the knowledge required to build my own robot and make vital decisions about how the robot is going to operate.
+
+**What went well**
+
+Extensive research was conducted on essential hardware components such as voltage regulators, motors, wheels, and soldering equipment. Progress was made in advancing Fusion 360 skills for 3D modeling. through research, I made a decisive choice to employ the differential drive method for steering, with the possibility of upgrading to servo mechanical steering in the future. 
+
+**What did not go well?**
+
+Despite efforts, two different Time-of-Flight (TOF) sensors tested with Arduino Uno encountered errors.
+While progress in the robotics domain aligns with expectations, the mapping aspect of the project lags behind.
+
+
+**Actions for next sprint**
+
+Accelerate Mapping Component Progress: focus to bridge the gap in the mapping aspect of the project.
+
+
