@@ -62,3 +62,7 @@ Research batteries and battery voltage, current, voltage regulators... etc, requ
 With the addition of the robotics and website related tasks in the product backlog, the project plan has been updated and adjusted accordingly.
 
 Most of the research is done, mainly research of the voltage requirements and batteries to use for the entire system is what's left. I expect  most of next month to be used for intensive development and setting up the entire robot system.
+
+### **April 1, April 2 and April 3**
+Researched buck converters, ESC, speed regulators, motor drivers, batteries, wire connectors and transmitters and receivers.
+https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/issues/38#issuecomment-2040694889
