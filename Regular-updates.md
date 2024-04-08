@@ -66,3 +66,7 @@ Most of the research is done, mainly research of the voltage requirements and ba
 ### **April 1, April 2 and April 3**
 Researched buck converters, ESC, speed regulators, motor drivers, batteries, wire connectors and transmitters and receivers.
 https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/issues/38#issuecomment-2040694889
+
+### **April 4 and April 5**
+Wrote script to get yaw angle from mpu6050. Soldered MPU6050 header pins. First time soldering, did not go well, messed up the the device. I have a spare MPU6050 will try more carefully soldering next.
+
