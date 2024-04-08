@@ -68,5 +68,5 @@ Researched buck converters, ESC, speed regulators, motor drivers, batteries, wir
 https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/issues/38#issuecomment-2040694889
 
 ### **April 4 and April 5**
-Wrote script to get yaw angle from mpu6050. Soldered MPU6050 header pins. First time soldering, did not go well, messed up the the device. I have a spare MPU6050 will try more carefully soldering next.
+Wrote script to get yaw angle from mpu6050. Soldered MPU6050 header pins. First time soldering, did not go well, messed up the the electronic device, might have touched some SMD with the hot wield by accident. I have a spare MPU6050 will try more carefully soldering next.
 
