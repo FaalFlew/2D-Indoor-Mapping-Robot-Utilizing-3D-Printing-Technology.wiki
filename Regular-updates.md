@@ -70,3 +70,13 @@ https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/issues/38#issuecomment
 ### **April 4 and April 5**
 Wrote script to get yaw angle from mpu6050. Soldered MPU6050 header pins. First time soldering, did not go well, messed up the the electronic device, might have touched some SMD with the hot wield by accident. I have a spare MPU6050 will try more carefully soldering next.
 
+### ** April 8, and April  9**
+soldering trouble was due to lack of flux, the solder did not have enough flux. Messed up the second MPU6050, solder has to be removed with wick.
+
+### **April 11 and April 12**
+Got started with the lidar on windows, looking for ways to connect the lidar was troublesome initially.
+
+tried to get started with lidar with raspberry pi 5 bookworm, encountered difficulties as ROS is not compatible with bookworm. Docker has to be installed and ROS 2 has to be run via docker container. Tried multiple methods, with no success.
+
+
+
