@@ -78,5 +78,17 @@ Got started with the lidar on windows, looking for ways to connect the lidar was
 
 tried to get started with lidar with raspberry pi 5 bookworm, encountered difficulties as ROS is not compatible with bookworm. Docker has to be installed and ROS 2 has to be run via docker container. Tried multiple methods, with no success.
 
+### **April 15, April 16 and April 17**
+
+Tested some of the motors motors and the encoders, sketched some attachment methods, decided on the direct coupling method between the wheels and the motors.
+
+explored some chassis and frame design options.
+
+### **April 18 and April 19**
+designed a cover plate for the lidar.
+
+3d printed cover plate for lidar.
+
+
 
 
