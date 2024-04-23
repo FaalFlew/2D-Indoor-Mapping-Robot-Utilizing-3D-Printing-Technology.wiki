@@ -113,6 +113,36 @@ While progress in the robotics domain aligns with expectations, the mapping aspe
 
 Accelerate Mapping Component Progress: focus to bridge the gap in the mapping aspect of the project.
 
-# 5 Sprint (3.April - 17 April)
+# 6 Sprint (3.April - 17 April)
 ![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/68b4c76c-a617-4db5-a51f-550836a8abd4)
 
+[Time Logs Reports 2024-04-23 21_54_55.pdf](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/files/15083468/Time.Logs.Reports.2024-04-23.21_54_55.pdf)
+
+# 5 Sprint (20.March - 3 April)
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/be1f87d7-f5ff-4dea-a3f5-991df3140113)
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/ccdf288f-5360-4b4f-8b7a-8e80ded1c257)
+
+[Time Logs Reports 2024-04-06 11_14_23.pdf](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/files/14893338/Time.Logs.Reports.2024-04-06.11_14_23.pdf)
+
+## 6 Retrospective (3.April - 17.April)
+**Sprint goals**
+
+The main goal of this sprint is to progress in the mapping component of the project, since it was lagging behind. Setting up required, software tools, sensors and generating maps, was a priority. 
+
+However, towards the end of the sprint the goal shifted towards progressing in the robot part of the project.
+
+**What went well**
+
+Wrote script to get yaw angle from MPU6050, which worked well.
+Explored various chassis and frame design options.
+Designed and 3D printed a cover plate for the lidar.
+
+**What did not go well?**
+
+Soldering attempts resulted in damaging two MPU6050 units due to insufficient flux
+Connecting the lidar posed initial challenges, particularly on Windows, and later on Raspberry Pi 5 (Bookworm) due to compatibility issues with ROS. 
+
+
+**Actions for next sprint**
+
+Focus on finishing one component of this project before moving on to the other one. In particular, it would be best to finish the robot component before moving on to the mapping and website components.
