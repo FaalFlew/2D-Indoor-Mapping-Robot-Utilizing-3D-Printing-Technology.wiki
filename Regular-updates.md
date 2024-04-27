@@ -89,6 +89,14 @@ designed a cover plate for the lidar.
 
 3d printed cover plate for lidar.
 
+### **April 22 and April 23**
+Designed and 3d printed hex nuts and motor bracket/ mount.
+
+Allowed the motor to be attachable.
+
+Soldered battery holder wires onto the respective motor terminals.
+
+
 
 
 
