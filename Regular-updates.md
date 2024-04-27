@@ -78,6 +78,8 @@ Got started with the lidar on windows, looking for ways to connect the lidar was
 
 tried to get started with lidar with raspberry pi 5 bookworm, encountered difficulties as ROS is not compatible with bookworm. Docker has to be installed and ROS 2 has to be run via docker container. Tried multiple methods, with no success.
 
+https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/issues/39#issuecomment-2053742147
+
 ### **April 15, April 16 and April 17**
 
 Tested some of the motors motors and the encoders, sketched some attachment methods, decided on the direct coupling method between the wheels and the motors.
