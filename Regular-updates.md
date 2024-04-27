@@ -89,13 +89,23 @@ designed a cover plate for the lidar.
 
 3d printed cover plate for lidar.
 
+https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/issues/43#issuecomment-2073486740
+
 ### **April 22 and April 23**
-Designed and 3d printed hex nuts and motor bracket/ mount.
+Designed and 3D printed hex nuts and motor bracket/ mount.
 
 Allowed the motor to be attachable.
 
 Soldered battery holder wires onto the respective motor terminals.
 
+### **April 24, April 25 and April 26**
+
+Designed and 3D printed custom chassis.
+
+Designed walls that can be attached to the robot chassis.
+
+attached motors, wheels, chassis and other necessary components to make the first version of the robot:
+https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/issues/45#issuecomment-2080126400
 
 
 
