@@ -115,5 +115,7 @@ Spent all day trying to get the l298N motor driver to work in order to control t
 
 Its not the best motor driver, but the point was to start off with this one just to know how to set up these motor drivers as an introduction, however I will move on to using other motor drivers.
 
+### **April 30**
 
-
+designed and 3d printed wall cover for chassis.
+https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/issues/47#issuecomment-2088405229
