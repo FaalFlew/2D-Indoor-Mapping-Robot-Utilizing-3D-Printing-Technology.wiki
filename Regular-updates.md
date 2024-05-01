@@ -109,6 +109,11 @@ Designed walls that can be attached to the robot chassis.
 attached motors, wheels, chassis and other necessary components to make the first version of the robot:
 https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/issues/45#issuecomment-2080126400
 
+### **April 28 and April 29**
+
+Spent all day trying to get the l298N motor driver to work in order to control the motors. It doesnt really work, sometimes there are blips of motor movement when i put a conductive material at certain pins. Either it requires 18650 batteries instead of AAA batteries due to a possible higher current requirement , or it simply does not work with 12v motors.
+
+Its not the best motor driver, but the point was to start off with this one just to know how to set up these motor drivers as an introduction, however I will move on to using other motor drivers.
 
 
 
