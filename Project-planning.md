@@ -118,11 +118,8 @@ Accelerate Mapping Component Progress: focus to bridge the gap in the mapping as
 
 [Time Logs Reports 2024-04-23 21_54_55.pdf](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/files/15083468/Time.Logs.Reports.2024-04-23.21_54_55.pdf)
 
-# 5 Sprint (20.March - 3 April)
-![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/be1f87d7-f5ff-4dea-a3f5-991df3140113)
-![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/ccdf288f-5360-4b4f-8b7a-8e80ded1c257)
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/987f0922-2251-47a6-8ee0-ea5981307464)
 
-[Time Logs Reports 2024-04-06 11_14_23.pdf](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/files/14893338/Time.Logs.Reports.2024-04-06.11_14_23.pdf)
 
 ## 6 Retrospective (3.April - 17.April)
 **Sprint goals**
