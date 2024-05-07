@@ -119,3 +119,10 @@ Its not the best motor driver, but the point was to start off with this one just
 
 designed and 3d printed wall cover for chassis.
 https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/issues/47#issuecomment-2088405229
+
+### **May 1, May 2 and May 3**
+Researched battery requirements more extensively for the project.
+
+Got started with the website. set up the web server but was not able to generate a self assigned SSL certificate for website in order to use HTTTPS, failed after a few attempts.
+
+Decided on the programming languages to use for the website and mapping, JavaScript and HTML 5 Canvas.
