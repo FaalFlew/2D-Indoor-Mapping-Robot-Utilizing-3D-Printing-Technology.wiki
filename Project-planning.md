@@ -160,7 +160,7 @@ The main goal of this sprint is to complete the robot component of the project. 
 
 **What went well**
 
-This was a very sucessful sprint compared to previous sprint. Almost everything went well except, getting the motor driver up and running to drive the robot. I was able to set up all the components together, including wheels, motor, motor mount, motor bracket, chassis, chassis walls,..etc.
+This was a very successful sprint compared to previous sprint. Almost everything went well except, getting the motor driver up and running to drive the robot. I was able to set up all the components together, including wheels, motor, motor mount, motor bracket, chassis, chassis walls,..etc.
 
 **What did not go well?**
 
@@ -171,4 +171,4 @@ I did however figure out that that the batteries may be the issue and not the mo
 
 **Actions for next sprint**
 
-Focus on finishing one component of this project before moving on to the other one. In particular, it would be best to finish the robot component before moving on to the mapping and website components.
+Focus on finishing the website component of the project.
