@@ -143,3 +143,13 @@ Connecting the lidar posed initial challenges, particularly on Windows, and late
 **Actions for next sprint**
 
 Focus on finishing one component of this project before moving on to the other one. In particular, it would be best to finish the robot component before moving on to the mapping and website components.
+
+# 7 Sprint (17.April - 1.May)
+
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/f2371dea-95a1-4e01-8659-0b13e6f4548a)
+
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/17d84666-d42d-4cea-8262-012c8c356889)
+
+[Time Logs Reports 2024-05-07 11_36_38.pdf](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/files/15234835/Time.Logs.Reports.2024-05-07.11_36_38.pdf)
+
+
