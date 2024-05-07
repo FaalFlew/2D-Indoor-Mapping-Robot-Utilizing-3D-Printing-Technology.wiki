@@ -152,4 +152,23 @@ Focus on finishing one component of this project before moving on to the other o
 
 [Time Logs Reports 2024-05-07 11_36_38.pdf](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/files/15234835/Time.Logs.Reports.2024-05-07.11_36_38.pdf)
 
+## 7 Retrospective (17.April - 1.May)
+**Sprint goals**
 
+The main goal of this sprint is to complete the robot component of the project. I decided to get at least one part of the project completely done so that I'm not left with a half done project in every aspect. Completing the robot component of the project entails designing components for robot build, 3d printing the components, connecting the components with the necessary electronics, motors, wheels,..etc. Being able to drive the robot using the FlySky transmitter and receiver, was also a goal of this sprint.
+
+
+**What went well**
+
+This was a very sucessful sprint compared to previous sprint. Almost everything went well except, getting the motor driver up and running to drive the robot. I was able to set up all the components together, including wheels, motor, motor mount, motor bracket, chassis, chassis walls,..etc.
+
+**What did not go well?**
+
+Unfortunately, the l298N motor driver did not work. Although it is well known that this is a bad motor driver, that is widely used due to its simplicity, cost and ease of use. I decide to use it due to ease of use, as someone going into a multitude of fields including electronics, with little to no experience. 
+
+I did however figure out that that the batteries may be the issue and not the motor board itself. I'm using AAA batteries and will soon test out the 18650 batteries to run the motor driver with. Will also look for alternative motor drivers that are more efficient.
+
+
+**Actions for next sprint**
+
+Focus on finishing one component of this project before moving on to the other one. In particular, it would be best to finish the robot component before moving on to the mapping and website components.
