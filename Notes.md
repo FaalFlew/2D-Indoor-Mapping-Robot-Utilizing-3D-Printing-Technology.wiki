@@ -64,8 +64,7 @@
 
 **Source:** Robot Operating System for Absolute Beginners: Robotics Programming Made Easy - by [Lentin Joseph]
 
-![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/cab3354a-9ba9-42ab-b1c7-41209a7bb4e2)
-
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/92691996-d713-44af-906f-fe89ecf09ef2)
 
 ---
 ## DC Motor
