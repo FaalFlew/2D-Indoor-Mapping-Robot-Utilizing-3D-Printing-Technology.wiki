@@ -126,3 +126,9 @@ Researched battery requirements more extensively for the project.
 Got started with the website. set up the web server but was not able to generate a self assigned SSL certificate for website in order to use HTTTPS, failed after a few attempts.
 
 Decided on the programming languages to use for the website and mapping, JavaScript and HTML 5 Canvas.
+
+### **May 4, May 5, May 6, May 7, May 8, May 9 and May 10**
+
+Worked mostly mostly on website, configuring batteries, testing..etc.
+
+
