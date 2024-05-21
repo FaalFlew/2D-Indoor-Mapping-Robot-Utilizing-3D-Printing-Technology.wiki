@@ -172,3 +172,30 @@ I did however figure out that that the batteries may be the issue and not the mo
 **Actions for next sprint**
 
 Focus on finishing the website component of the project.
+
+# 8 Sprint (1.May - 21.May)
+
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/329617e3-339c-46f9-8d96-ae7bc5ebbd33)
+
+![image](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/assets/126261797/28988fbe-7e0b-4a59-b3b6-ecb14a725d69)
+
+[Time Logs Reports 2024-05-21 02_14_39.pdf](https://github.com/FaalFlew/Mapping-Robot-Computer-Vision/files/15383588/Time.Logs.Reports.2024-05-21.02_14_39.pdf)
+
+## 8 Retrospective (1.May- 21.May)
+**Sprint goals**
+
+The main goal of this sprint was to complete the website component of the project. This Entails generating a map from the lidar sensor data, implementing a line segment detection algorithm and finally sending the robot data from Arduino to the website, as well as sending data from website to Arduino microcontroller.
+
+**What went well**
+
+I was able to create a website where the user can select a .txt file containing lidar sample data and generate a visual map using the Canvas API.
+I also created a line segment detection algorithm that detects clusters of lines which are close to each other, and then draw a line path through them using the Canvas API.
+
+**What did not go well?**
+
+Due to time constraints, I was not able to pull some data from the microcontroller into the website or vice versa.
+
+**Actions for next sprint**
+
+No sprints left.
+
